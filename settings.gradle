@@ -1,0 +1,5 @@
+/*
+ * Les paramètres du projet Gradle.
+ */
+
+rootProject.name = 'PacMan'

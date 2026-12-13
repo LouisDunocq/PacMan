@@ -1,0 +1,31 @@
+/*
+ * La configuration de Gradle pour compiler et exécuter le projet.
+ */
+plugins {
+    id 'application'
+    id 'java'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+// sans ça, sous Windows les accents peuvent être mal lus à la compilation
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+repositories {
+    mavenCentral()
+}
+
+application {
+    mainClass = 'fr.univartois.butinfo.ihm.PacManApplication'
+}
+
+javafx {
+    version = '21.0.1'
+    modules = ['javafx.controls', 'javafx.fxml']
+}

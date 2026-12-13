@@ -1,0 +1,10 @@
+# fichiers générés, pas besoin de les mettre sur git
+.gradle/
+build/
+out/
+bin/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
