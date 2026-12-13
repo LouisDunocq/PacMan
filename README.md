@@ -1,7 +1,6 @@
-# PacMan (version fusionnée)
+# PacMan
 
 Un petit PacMan en JavaFX, réalisé pour le TP d'IHM (BUT informatique, Université d'Artois).
-(voir la partie « D'où vient le code »). Il n'est pas parfait, mais on peut y jouer de bout en bout.
 
 ## Ce qu'on peut faire
 
